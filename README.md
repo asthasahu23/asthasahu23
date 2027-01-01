@@ -1,364 +1,241 @@
 
-<!-- PROFILE HEADER -->
+<h1 align="center">Hi, I'm Astha Sahu 👋</h1>
 
-<div align="center">
+<h3 align="center">
+Python Full Stack Developer | Software Engineer
+</h3>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Astha%20Sahu&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%7C%20IoT%20Engineering&descSize=16&descAlignY=60"/>
+<p align="center">
+Building scalable backend solutions, responsive web applications, and data-driven dashboards.
+</p>
 
-<a href="https://linkedin.com/in/astha-sahu-aa08ab1a5">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/asthasahu23">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/>
-
-![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-2563EB?style=flat-square)
-![Availability](https://img.shields.io/badge/Open%20to%20Work-Software%20Engineering-16A34A?style=flat-square)
-
-</div>
-
----
-
-<div align="center">
-
-[About](#about-me) ·
-[Skills](#technical-skills) ·
-[Experience](#industrial-experience) ·
-[Projects](#featured-projects) ·
-[Publications](#research-publications) ·
-[Statistics](#github-statistics) ·
-[Contact](#connect-with-me)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/asthasahu23">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:asthasahu351@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/asthasahu23">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-I am a Computer Science and Engineering graduate with one year of industrial traineeship experience in software development, real-time monitoring, REST APIs, data validation, and IoT systems.
+I am a Software Engineer with 1.5 years of experience in Python backend development, full-stack web applications, API integration, deployment, and application maintenance.
 
-My interests lie in building reliable, scalable, and maintainable software solutions that address real-world engineering challenges.
+My technical interests include backend engineering, RESTful API development, database management, real-time data processing, and responsive frontend development.
 
-- Software development and full-stack applications
-- Backend engineering and REST API development
-- Real-time data processing and monitoring
-- Software testing and quality assurance
-- Industrial IoT and system integration
-- DevOps and software delivery automation
-
-**Open to software engineering opportunities, internships, and technical collaborations.**
+- 💻 Skilled in Python, FastAPI, Flask, MySQL, and React.js.
+- ⚙️ Experienced in REST API development and application integration.
+- 📊 Hands-on experience with Pandas, Streamlit, and data visualization.
+- 🌐 Passionate about building reliable and maintainable software solutions.
+- 📍 Based in Hyderabad, India.
+- 💼 Open to Python Developer, Full Stack Developer, and Software Engineer opportunities.
+- 🚀 Available for immediate joining.
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
-<details open>
-<summary><b>Programming Languages</b></summary>
+### Programming Languages
 
-<br/>
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-</details>
+### Backend Development
 
-<details open>
-<summary><b>Frontend & Web Development</b></summary>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 
-<br/>
+### Frontend Development
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
 
-- Responsive web applications
-- Component-based development
-- Dashboard development
-- REST API integration
-- Real-time data visualization
+### Database and Data Processing
 
-</details>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-<details open>
-<summary><b>Backend & Database Engineering</b></summary>
-
-<br/>
-
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![NoSQL](https://img.shields.io/badge/NoSQL-47A248?style=for-the-badge)
-
-- REST API development
-- Data validation and processing
-- Database fundamentals
-- API contracts
-- System design fundamentals
-
-</details>
-
-<details>
-<summary><b>DevOps & Automation Tools</b></summary>
-
-<br/>
+### Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Groovy](https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>Software Testing & Quality Assurance</b></summary>
-
-<br/>
-
-- Functional testing
-- API testing
-- Data validation testing
-- Test data simulation
-- Application debugging
-- Defect identification
-- Technical documentation
-
-</details>
-
-<details>
-<summary><b>IoT & Real-Time Systems</b></summary>
-
-<br/>
-
-- Sensor data integration
-- Real-time monitoring
-- Geospatial data integration
-- Environmental monitoring
-- Rule-based hazard detection
-- Data pipelines and dashboards
-
-</details>
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## Industrial Experience
+## 💼 Professional Experience
 
-### Coal India Limited – CMPDI RI V
+### Software Engineer | MindsAhead Digital
 
-**IoT & Software Development Trainee**  
-March 2025 – March 2026
+**April 2025 – October 2026 | Full-time | Remote**
 
-![Software Development](https://img.shields.io/badge/Software-Development-blue)
-![REST API](https://img.shields.io/badge/REST-API-green)
-![IoT](https://img.shields.io/badge/Industrial-IoT-orange)
-![Testing](https://img.shields.io/badge/Software-Testing-purple)
-
-Contributed to the development of an industrial monitoring platform focused on mine safety and environmental hazard detection.
-
-<details open>
-<summary><b>Roles and Responsibilities</b></summary>
-
-<br/>
-
-- Developed REST APIs for receiving, validating, and serving sensor data.
-- Contributed to data ingestion, processing, storage, and visualization.
-- Built responsive React dashboards with real-time monitoring.
-- Implemented threshold-based hazard detection logic.
-- Integrated sensor and geospatial information.
-- Defined API contracts between system components.
-- Performed testing using live and simulated sensor data.
-- Collaborated with operational and technical teams.
-- Contributed to technical documentation.
-
-</details>
+- Developed and maintained full-stack web applications using Python, JavaScript, and React.js.
+- Contributed to backend business logic, REST API development, and database operations.
+- Implemented reusable frontend components and responsive user interfaces.
+- Integrated frontend applications with backend services and APIs.
+- Diagnosed and resolved application defects through debugging and root cause analysis.
+- Participated in requirement analysis, development, deployment, and application maintenance.
+- Managed source code using Git and GitHub and maintained technical documentation.
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### TerraWatch Connect
+### 🌍 TerraWatch Connect (TWC)
 
-[![Repository](https://img.shields.io/badge/Source_Code-View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/asthasahu23/TerraWatch-Connect)
-[![Research](https://img.shields.io/badge/Research-Publication-2563EB?style=for-the-badge)](https://doi.org/10.22214/IJRASET.2026.79266)
+**IoT-Based Environmental Monitoring and Mine Safety Platform**
 
-An IoT-based mine safety and environmental monitoring framework designed to collect real-time sensor information, detect environmental hazards, and present early warnings through a centralized dashboard.
+A data-driven monitoring platform designed to process environmental sensor readings, visualize real-time information, and support early identification of environmental hazards.
 
-<details open>
-<summary><b>Key Features</b></summary>
+**Key Features**
 
-<br/>
+- Real-time environmental sensor monitoring.
+- Sensor data processing and validation using Python and Pandas.
+- Interactive Streamlit dashboard.
+- Historical trend visualization.
+- Threshold-based hazard detection.
+- REST API integration and geospatial data visualization.
 
-- Real-time environmental monitoring
-- Sensor data collection and validation
-- Threshold-based hazard detection
-- Risk-level visualization
-- Site-wise monitoring
-- Geospatial information integration
-- Centralized monitoring dashboard
+**Tech Stack:** Python, Pandas, Streamlit, REST APIs, IoT
 
-</details>
-
-<details>
-<summary><b>High-Level System Architecture</b></summary>
-
-<br/>
-
-```mermaid
-flowchart LR
-    A[Environmental Sensors] --> B[Data Ingestion]
-    B --> C[Data Validation]
-    C --> D[Backend Processing]
-    D --> E[Data Storage]
-    D --> F[Hazard Detection]
-    E --> G[REST API]
-    F --> G
-    G --> H[Monitoring Dashboard]
-    H --> I[Risk Indicators and Alerts]
-```
-
-</details>
-
-<details>
-<summary><b>Engineering Concepts</b></summary>
-
-<br/>
-
-- Real-time application development
-- API integration
-- Data processing
-- Rule-based event detection
-- System integration
-- Dashboard engineering
-- Data reliability
-
-</details>
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asthasahu23/TerraWatch-Connect)
 
 ---
 
-### Deforestation & Wildlife Protection System
+### 🌐 1Networks
 
-[![Publication](https://img.shields.io/badge/Research-Publication-2563EB?style=for-the-badge)](https://doi.org/10.22214/IJRASET.2025.69791)
+**Corporate IT Services Website**
 
-An IoT-based environmental protection framework designed to monitor deforestation and wildlife displacement near mining zones.
+A responsive corporate website designed to showcase IT services, business solutions, company information, and customer enquiry functionality.
 
-<details>
-<summary><b>Project Highlights</b></summary>
+**Key Features**
 
-<br/>
+- Reusable React.js components.
+- Responsive desktop and mobile interfaces.
+- Client-side navigation using React Router.
+- Corporate service and information pages.
+- EmailJS contact form integration.
+- Maintainable frontend architecture.
 
-- Environmental monitoring
-- Sensor-based detection
-- Wildlife protection
-- Real-time alerting
-- Environmental data collection
+**Tech Stack:** React.js, JavaScript, Tailwind CSS, React Router, EmailJS
 
-</details>
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asthasahu23/1networks)
+[![Live Website](https://img.shields.io/badge/Live_Website-Visit-2EA44F?style=for-the-badge)](https://www.1networks.in/)
 
 ---
 
-## Research Publications
+### 🏗️ Murthy Constructions
 
-| Research Project | Year | Publication |
+**Construction and Business Portfolio Website**
+
+A professional business website designed to showcase construction services, company information, project portfolios, and customer enquiry options.
+
+**Key Features**
+
+- Responsive website design.
+- Construction service pages.
+- Project portfolio presentation.
+- Company information and contact sections.
+- Mobile-friendly navigation.
+- Structured and accessible content.
+
+**Tech Stack:** HTML5, CSS3, JavaScript
+
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asthasahu23/murthy-constructions)
+[![Live Website](https://img.shields.io/badge/Live_Website-Visit-2EA44F?style=for-the-badge)](https://www.murthyconstructions.com/)
+
+---
+
+## 🎯 Core Competencies
+
+- Python Backend Development
+- RESTful API Development and Integration
+- Full Stack Application Development
+- Relational Database Management
+- Data Processing and Visualization
+- Responsive Web Development
+- Application Debugging and Maintenance
+- Software Development Life Cycle
+- Version Control and Technical Documentation
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology — Computer Science and Engineering**
+
+Government Engineering College, Bilaspur  
+2022 – 2025
+
+**Diploma — Computer Science and Engineering**
+
+Government Girls Polytechnic, Bilaspur  
+2019 – 2022
+
+---
+
+## 📚 Research and Publications
+
+| Research Paper | Publication | Year |
 |---|---|---|
-| TerraWatch Connect | 2026 | [View Research Paper](https://doi.org/10.22214/IJRASET.2026.79266) |
-| Deforestation & Wildlife Protection System | 2025 | [View Research Paper](https://doi.org/10.22214/IJRASET.2025.69791) |
+| TerraWatch Connect | IJRASET | 2026 |
+| Deforestation and Wildlife Protection System | IJRASET | 2025 |
 
 ---
 
-## Education
+## 📊 GitHub Statistics
 
-| Qualification | Institution | Duration |
-|---|---|---|
-| B.Tech. — Computer Science & Engineering | Government Engineering College, Bilaspur | 2022–2025 |
-| Diploma — Computer Science & Engineering | Government Girls Polytechnic, Bilaspur | 2019–2022 |
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=asthasahu23&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asthasahu23&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
----
-
-## Current Development Roadmap
-
-### Existing Technical Foundation
-
-- [x] Programming fundamentals
-- [x] REST API development
-- [x] React dashboard development
-- [x] API testing and data validation
-- [x] Industrial IoT project development
-
-### Areas of Further Development
-
-- [ ] Advanced Java and Spring Boot
-- [ ] Microservices architecture
-- [ ] Database optimization
-- [ ] Automated software testing
-- [ ] GitHub Actions and CI/CD
-- [ ] Cloud deployment
-- [ ] Distributed systems
-- [ ] Open-source contributions
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=asthasahu23&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-## GitHub Statistics
+## 📈 Contribution Activity
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=asthasahu23&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=asthasahu23&show_icons=true&theme=default&hide_border=true"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=asthasahu23&layout=compact&theme=github_dark&hide_border=true"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asthasahu23&layout=compact&theme=default&hide_border=true"/>
-</picture>
-
-</div>
-
-### Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=asthasahu23&theme=github-compact&hide_border=true"/>
-
-</div>
-
-[View my GitHub contributions](https://github.com/asthasahu23?tab=overview)
-
-*Language statistics represent repository code composition, not proficiency levels.*
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asthasahu23&theme=tokyo-night&hide_border=true"/>
+</p>
 
 ---
 
-## Professional Interests
+## 🤝 Let's Connect
 
-| Software Engineering | Infrastructure | Quality Engineering |
-|---|---|---|
-| Backend Development | Docker | API Testing |
-| Full-Stack Applications | CI/CD | Functional Testing |
-| Real-Time Systems | Cloud Fundamentals | Test Automation |
-| REST API Design | DevOps | Data Validation |
-| System Architecture | Deployment Automation | Debugging |
+I am interested in software engineering opportunities, collaborative development, and building practical technology solutions.
+
+- **LinkedIn:** [Astha Sahu](https://www.linkedin.com/in/asthasahu23)
+- **Email:** [asthasahu351@gmail.com](mailto:asthasahu351@gmail.com)
+- **GitHub:** [asthasahu23](https://github.com/asthasahu23)
+- **Location:** Hyderabad, Telangana, India
 
 ---
 
-## Connect With Me
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=asthasahu23&label=Profile%20Views&color=0e75b6&style=flat-square"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <b>Building reliable software. Solving real-world problems. Continuously learning.</b>
+</p>
 
-<a href="https://linkedin.com/in/astha-sahu-aa08ab1a5">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/asthasahu23?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Open to software engineering opportunities and meaningful technical collaborations.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=110&section=footer"/>
-
-</div>
+<p align="center">
+  Thank you for visiting my profile!
+</p>
